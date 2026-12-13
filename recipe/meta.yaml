@@ -3,7 +3,7 @@
 
 package:
   name: r-salso
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 37ab3deb7679d6fbd3d37d93f1226fd4d1d634512e70761c65d1d546a009f33b
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   rpaths:
     - lib/R/lib/
